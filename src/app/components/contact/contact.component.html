@@ -1,0 +1,63 @@
+<section id="contact" class="container section">
+  <h3 class="section-title">Get in touch</h3>
+
+  <div class="contact-grid">
+    <!-- Left Side -->
+    <div class="left">
+      <p class="lead">Let's Talk About Your Next Project</p>
+      <p class="muted">
+        Discuss a project or just want to say hi? Connect with me via email or phone.
+      </p>
+      <ul class="details">
+        <li><strong>Phone:</strong> {{ resume.phone }}</li>
+        <li><strong>Email:</strong> {{ resume.email }}</li>
+        <li><strong>Location:</strong> {{ resume.location }}</li>
+      </ul>
+    </div>
+
+    <!-- Right Side -->
+    <div class="right card">
+      <form (ngSubmit)="submit()" #contactForm="ngForm">
+        <input
+          type="text"
+          required
+          placeholder="Full Name"
+          [(ngModel)]="form.name"
+          name="name"
+        />
+
+        <input
+          type="email"
+          required
+          placeholder="Email"
+          [(ngModel)]="form.email"
+          name="email"
+        />
+
+        <input
+          type="text"
+          placeholder="Subject"
+          [(ngModel)]="form.subject"
+          name="subject"
+        />
+
+        <textarea
+          placeholder="Message"
+          rows="6"
+          required
+          [(ngModel)]="form.message"
+          name="message"
+        ></textarea>
+
+        <div class="actions">
+          <button class="cta" type="submit" [disabled]="loading">
+            {{ loading ? 'Sending...' : 'Send Message' }}
+          </button>
+        </div>
+      </form>
+
+      <!-- Optional feedback message -->
+      <p *ngIf="loading" class="muted">Please wait while your message is being sent...</p>
+    </div>
+  </div>
+</section>

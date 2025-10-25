@@ -1,0 +1,42 @@
+// projects.scss
+
+.projects-grid {
+    display: table;
+    width: 100%;
+    border-spacing: 0 20px; // creates a 20px vertical gap between rows
+    border-collapse: separate; // ensures border-spacing works properly
+  
+    .project {
+      display: table-row;
+      background: #1e1e1e;
+      border-radius: 8px;
+      transition: background 0.2s ease;
+  
+      &:hover {
+        background: #2a2a2a;
+      }
+  
+      // Example columns (you can adjust as needed)
+      > * {
+        display: table-cell;
+        padding: 1rem;
+        vertical-align: middle;
+        color: #fff;
+      }
+  
+      h4 {
+        margin-bottom: 0.4rem;
+      }
+  
+      .muted {
+        color: var(--muted, #aaa);
+        font-size: 0.9rem;
+      }
+  
+      .tech {
+        color: #ddd;
+        font-size: 0.9rem;
+      }
+    }
+  }
+  

@@ -1,0 +1,10 @@
+<section id="projects" class="container section">
+  <h3 class="section-title">Projects / Case Studies</h3>
+  <div class="grid projects-grid">
+    <div class="card project" *ngFor="let p of projects">
+      <h4>{{ p.name }}</h4>
+      <p class="muted">{{ p.desc }}</p>
+      <div class="tech" *ngIf="p.tech">Tech: <span *ngFor="let t of p.tech; let i = index">{{ t }}<span *ngIf="i < p.tech.length-1">, </span></span></div>
+    </div>
+  </div>
+</section>

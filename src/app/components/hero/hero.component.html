@@ -1,0 +1,27 @@
+<section class="hero container">
+    <div class="hero-grid">
+      <div class="hero-left">
+        <p class="intro">HELLO, I'M</p>
+        <h1 class="name"><span class="accent">{{ resume.name.split(' ')[0] }}</span> {{ resume.name.split(' ').slice(1).join(' ') }}</h1>
+        <h2 class="title">{{ resume.title }}</h2>
+        <p class="summary">{{ resume.summary }}</p>
+  
+        <div class="hero-actions">
+          <a href="assets/resume.pdf" class="cta" target="_blank" rel="noreferrer">Download Resume</a>
+          <a routerLink="/contact" class="cta outline">Contact Me</a>
+        </div>
+  
+        <div class="socials">
+          <a [href]="resume.github" target="_blank" rel="noreferrer">GitHub</a> •
+          <a [href]="resume.linkedin" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+  
+      <div class="hero-right">
+        <div class="avatar-wrap">
+          <img src="assets/profile.png" alt="profile" class="avatar" />
+        </div>
+      </div>
+    </div>
+  </section>
+  

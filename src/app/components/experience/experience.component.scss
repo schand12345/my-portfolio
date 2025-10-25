@@ -1,0 +1,26 @@
+.section {
+  padding: 2rem 0;
+}
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  .exp {
+    @extend .card !optional;
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    .bullets {
+      margin-top: 0.75rem;
+      color: #ddd;
+      li {
+        margin-bottom: 0.5rem;
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+.section { padding: 2rem 0; }
+.contact-grid { display:grid; grid-template-columns: 1fr 420px; gap:1.25rem; align-items: start;
+  .left { .lead { font-size:1.6rem; margin-bottom: .5rem; } .muted { color: var(--muted); margin-bottom: 1rem; } .details { color:#ddd; li { margin-bottom: .5rem; } } }
+  .right { input, textarea { width:100%; padding:0.75rem; margin-bottom:0.6rem; background:#0d0d0d; border:1px solid #1a1a1a; color:#fff; border-radius:6px; } .actions { display:flex; justify-content:flex-end; } }
+}
+@media (max-width:900px) { .contact-grid { grid-template-columns: 1fr; .right { order: 2; } .left { order: 1; } } }

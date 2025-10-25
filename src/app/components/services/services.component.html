@@ -1,0 +1,10 @@
+<section id="services" class="container section">
+  <h3 class="section-title">Services</h3>
+  <div class="grid services-grid">
+    <div class="card service" *ngFor="let s of services">
+      <div class="icon">{{ s.icon }}</div>
+      <h4>{{ s.title }}</h4>
+      <p class="muted">{{ s.desc }}</p>
+    </div>
+  </div>
+</section>

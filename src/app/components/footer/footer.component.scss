@@ -1,0 +1,4 @@
+.footer { border-top: 1px solid rgba(255,255,255,0.04); padding: 1rem 0; color: var(--muted);
+  .foot-inner { display:flex; justify-content:space-between; align-items:center; }
+  a { color: var(--muted); margin-left: 1rem; &:hover { color: var(--accent); } }
+}

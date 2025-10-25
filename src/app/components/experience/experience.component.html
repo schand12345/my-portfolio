@@ -1,0 +1,16 @@
+<section id="experience" class="container section">
+  <h3 class="section-title">Experience</h3>
+  <div class="timeline">
+    <div class="exp" *ngFor="let e of experiences">
+      <div class="exp-header">
+        <div>
+          <h4>{{ e.role }} <span class="company">— {{ e.company }}</span></h4>
+          <div class="meta">{{ e.location }} • {{ e.period }}</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li *ngFor="let b of e.bullets">{{ b }}</li>
+      </ul>
+    </div>
+  </div>
+</section>
